@@ -1,14 +1,16 @@
 <template>
   <section class="ai-running-report-card">
-    <button
-      type="button"
-      class="ai-running-report-toggle"
-      :aria-expanded="expanded"
-      @click="expanded = !expanded"
-    >
-      <h2>AI 요약리포트</h2>
-      <span aria-hidden="true">{{ expanded ? "접기" : "펼치기" }}</span>
-    </button>
+    <h2 class="ai-running-report-heading">
+      <button
+        type="button"
+        class="ai-running-report-toggle"
+        :aria-expanded="expanded"
+        @click="expanded = !expanded"
+      >
+        <span>AI 요약 리포트</span>
+        <span class="ai-running-report-toggle-action" aria-hidden="true">{{ expanded ? "접기" : "펼치기" }}</span>
+      </button>
+    </h2>
 
     <div v-if="expanded" class="ai-running-report-body">
       <div v-if="loadingLatest" class="ai-running-report-state">
