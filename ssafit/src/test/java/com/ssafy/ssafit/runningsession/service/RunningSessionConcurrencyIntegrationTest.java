@@ -1,9 +1,11 @@
 package com.ssafy.ssafit.runningsession.service;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.SoftAssertions.assertSoftly;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -20,6 +22,7 @@ import com.ssafy.ssafit.common.exception.ErrorCode;
 import com.ssafy.ssafit.mapper.DatabaseIntegrationTestSupport;
 import com.ssafy.ssafit.member.domain.Member;
 import com.ssafy.ssafit.runningsession.domain.RunningSession;
+import com.ssafy.ssafit.runningsession.domain.RunningSessionParticipant;
 import com.ssafy.ssafit.runningsession.domain.RunningSessionStatus;
 import com.ssafy.ssafit.runningsession.mapper.RunningSessionMapper;
 import com.ssafy.ssafit.runningsession.mapper.RunningSessionParticipantMapper;

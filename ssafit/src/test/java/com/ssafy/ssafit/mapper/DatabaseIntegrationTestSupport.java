@@ -108,7 +108,7 @@ public abstract class DatabaseIntegrationTestSupport {
 
         for (String grant : grants) {
             String normalized = grant.toLowerCase()
-                    .replace("\`", "")
+                    .replace("`", "")
                     .replace("\\", "");
             boolean usageGrant = normalized.contains("grant usage on *.*");
             boolean dedicatedDatabaseGrant =
